@@ -15,7 +15,7 @@ export default function Home() {
   const [loading, setLoading] = useState<boolean>(false);
   const [selectedEndpoint, setSelectedEndpoint] = useState<string>("");
 
-  const API_BASE = "http://localhost:3001";
+  const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001';
 
   const apiCall = async (
     method: string,
